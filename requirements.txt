@@ -1,7 +1,6 @@
 scikit-learn<1.10
 plotly
-pandas 
-numpy 
-scikit-learn
+pandas
+numpy
 openpyxl
 matplotlib
